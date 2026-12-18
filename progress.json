@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:33:38.609Z",
+  "generated_at": "2026-12-18T15:35:28.888Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-18T15:33:09.275Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:82": {
+      "kind": "problem",
+      "id": "82",
+      "title": "Grayscale Image Contrast Calculator",
+      "difficulty": "easy",
+      "category": "Computer Vision",
+      "url": "https://www.deep-ml.com/problems/82",
+      "path": "problems/0082-grayscale-image-contrast-calculator",
+      "first_solved_at": "2026-12-18T15:35:00.055Z",
+      "last_pushed_at": "2026-12-18T15:35:00.055Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
