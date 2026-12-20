@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:43:35.496Z",
+  "generated_at": "2026-12-20T08:28:12.772Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -258,6 +258,19 @@
       "path": "math/0481-inverting-a-classifier-the-langevin-update-under-a-gaussian-prior",
       "first_solved_at": "2026-12-19T17:43:05.785Z",
       "last_pushed_at": "2026-12-19T17:43:05.785Z"
+    },
+    "problem:35": {
+      "kind": "problem",
+      "id": "35",
+      "title": "Convert Vector to Diagonal Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/35",
+      "path": "problems/0035-convert-vector-to-diagonal-matrix",
+      "first_solved_at": "2026-12-20T08:27:44.192Z",
+      "last_pushed_at": "2026-12-20T08:27:44.192Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
