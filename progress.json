@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:28:12.772Z",
+  "generated_at": "2026-12-20T10:05:11.047Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -271,6 +271,19 @@
       "last_pushed_at": "2026-12-20T08:27:44.192Z",
       "language": "python",
       "lines": 5
+    },
+    "problem:129": {
+      "kind": "problem",
+      "id": "129",
+      "title": "Calculate Unigram Probability from Corpus",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/129",
+      "path": "problems/0129-calculate-unigram-probability-from-corpus",
+      "first_solved_at": "2026-12-20T10:04:42.165Z",
+      "last_pushed_at": "2026-12-20T10:04:42.165Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
